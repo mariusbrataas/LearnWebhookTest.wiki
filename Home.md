@@ -1,3 +1,3 @@
 Welcome to the LearnWebhookTest wiki!
 
-Maiskorn i grønn saus
+Maiskorn i blå saus
